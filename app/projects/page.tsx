@@ -15,6 +15,8 @@ type Project = {
   category: Category;
   location: string;
   images: string[];
+  date?: string;
+  coordinates?: string;
 };
 
 // Replace with real projects/photos. Each project can hold as many
@@ -132,6 +134,19 @@ const projects: Project[] = [
     "/images/projects/static-vertical-load-test/1.jpeg",
     "/images/projects/static-vertical-load-test/2.jpeg",
     "/images/projects/static-vertical-load-test/3.jpeg",
+  ],
+},
+{
+  slug: "pile-testing-jhikra",
+  title: "Pile Testing Work",
+  category: "Infrastructure",
+  location: "Jhikra, West Bengal, India",
+  date: "11 December 2026",
+  coordinates: "23.87118° N, 88.06717° E",
+  images: [
+    "/images/projects/dynamic-pile-load-test-jhikra-west-bengal/1.jpeg",
+    "/images/projects/dynamic-pile-load-test-jhikra-west-bengal/2.jpeg",
+    "/images/projects/dynamic-pile-load-test-jhikra-west-bengal/3.jpeg",
   ],
 },
 ];
@@ -295,6 +310,22 @@ function ProjectsContent() {
                     <p className="mt-1 text-sm text-[var(--graphite)]">
                       {project.location}
                     </p>
+                    {project.date && (
+                      <p
+                        className="mt-2 text-[11px] uppercase tracking-wide text-[var(--graphite)]"
+                        style={{ fontFamily: "var(--font-dm-mono)" }}
+                      >
+                        {project.date}
+                      </p>
+                    )}
+                    {project.coordinates && (
+                      <p
+                        className="mt-1 text-[11px] text-[var(--graphite)]"
+                        style={{ fontFamily: "var(--font-dm-mono)" }}
+                      >
+                        {project.coordinates}
+                      </p>
+                    )}
                   </button>
                 );
               })}

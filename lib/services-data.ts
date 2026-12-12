@@ -157,6 +157,22 @@ export const services: Service[] = [
     ],
     accent: "green",
   },
+  {
+    id: "dye-penetrant-test",
+    number: "09",
+    title: "Dye Penetrant Test (DPT)",
+    subtitle: "Surface-Breaking Defect Detection",
+    description:
+      "Dye Penetrant Testing is a non-destructive surface inspection method used to detect discontinuities that are open to the surface of welds and other suitable materials.",
+    applications: ["Weld joints", "Castings", "Machined surfaces", "Fabricated components"],
+    scope: [
+      "Detection of surface-breaking cracks",
+      "Identification of porosity open to the surface",
+      "Detection of weld surface defects",
+      "Identification of laps, seams and surface discontinuities",
+    ],
+    accent: "blueprint",
+  },
 ];
 
 export const whyChooseUs = [
@@ -189,7 +205,7 @@ export const whyChooseUs = [
 export const keyServiceGroups = [
   {
     title: "NDT & Structural Testing",
-    items: ["Rebound Hammer", "UPV", "Rebar Scanning", "Corrosion Assessment", "Concrete Investigation"],
+    items: ["Rebound Hammer", "UPV", "Rebar Scanning", "Dye Penetrant Test (DPT)", "Corrosion Assessment", "Concrete Investigation"],
   },
   {
     title: "Pile & Foundation Testing",

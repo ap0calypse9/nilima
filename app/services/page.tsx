@@ -89,7 +89,7 @@ export default function ServicesPage() {
                       className="text-xs tracking-wide"
                       style={{ fontFamily: "var(--font-dm-mono)", color: accentVar }}
                     >
-                      {item.number} / 08
+                      {item.number} / {String(services.length).padStart(2, "0")}
                     </p>
                     <h2 className="mt-3 text-2xl font-semibold leading-tight text-[var(--ink)] md:text-3xl">
                       {item.title}

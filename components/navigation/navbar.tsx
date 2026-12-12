@@ -43,6 +43,7 @@ const menuItems = [
       { title: "Structural Health Assessment", href: "/services#structural-health-assessment" },
       { title: "Engineering Survey", href: "/services#engineering-survey" },
       { title: "Pile Testing Services", href: "/services#pile-testing-services" },
+      { title: "Dye Penetrant Test (DPT)", href: "/services#dye-penetrant-test" },
     ],
   },
   {
