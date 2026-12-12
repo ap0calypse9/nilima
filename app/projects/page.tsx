@@ -149,6 +149,18 @@ const projects: Project[] = [
     "/images/projects/dynamic-pile-load-test-jhikra-west-bengal/3.jpeg",
   ],
 },
+{
+  slug: "nos-destructive-testing-west-bengal",
+  title: "Nos-Destructive Testing (NDT)",
+  category: "Buildings",
+  location: "West Bengal, India",
+  date: "12 December 2026",
+  images: [
+    "/images/projects/non-destructive-testing-west-bengal/1.jpeg",
+    "/images/projects/non-destructive-testing-west-bengal/2.jpeg",
+    "/images/projects/non-destructive-testing-west-bengal/3.jpeg",
+  ],
+},
 ];
 
 const filters: { label: string; value: Category | "All" }[] = [
